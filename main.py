@@ -13,13 +13,20 @@ LINE = (
 )
 
 
+def validate(line: str) -> None:
+    """Check the line against the brief: one line, at most 280 characters."""
+    assert "\n" not in line, "entry must be a single line"
+    assert len(line) <= 280, f"entry is {len(line)} chars, over the 280 limit"
+    assert line.strip(), "entry must not be blank"
+
+
 def main() -> None:
-    assert "\n" not in LINE, "entry must be a single line"
-    assert len(LINE) <= 280, f"entry is {len(LINE)} chars, over the 280 limit"
+    validate(LINE)
     target = Path("/output/entry.txt")
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(LINE + "\n", encoding="utf-8")
     print(LINE)
+    print(f"({len(LINE)} characters, one line)")
 
 
 if __name__ == "__main__":
