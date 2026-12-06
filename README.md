@@ -18,7 +18,7 @@ One line, at most 280 characters, that promotes Indonesia to the world — and m
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt`, deterministically, with no dependencies. `entry.txt` in this repo holds the same line.
+Writes the line to `/output/entry.txt`, deterministically, with no dependencies, after validating it against the brief (one line, at most 280 characters). `entry.txt` in this repo holds the same line. Running it prints the line plus its character count (230).
 
 ---
 
