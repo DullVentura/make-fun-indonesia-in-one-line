@@ -8,9 +8,9 @@ One line, at most 280 characters, that promotes Indonesia to the world — and m
 
 ## The line
 
-> Seventeen thousand islands, one sunrise over Bromo's smoking crater, salt on your skin in Raja Ampat, and a grandmother in Yogyakarta pressing warm klepon into your hands — Indonesia doesn't ask you to visit, it dares you to stay.
+> At dawn on Bromo, the crater smokes below your boots and the whole valley turns gold — Indonesia is the morning you will measure every other morning against. Book the flight.
 
-230 characters, one line. Mountains (Bromo), beaches (Raja Ampat), food (klepon), culture and people (a grandmother in Yogyakarta) — every angle of the brief in a single vivid picture, ending on a dare to stay.
+174 characters, one line. One concrete scene, not a stack — dawn on Bromo, crater smoke below your boots, the valley turning gold — then an explicit booking push. Mountains, and the morning you measure every other morning against. v3 beat v2 in the Local Rubric Duel 2/3 (see CANDIDATES.md); v2's line is kept in git history.
 
 ## Run it
 
@@ -18,7 +18,7 @@ One line, at most 280 characters, that promotes Indonesia to the world — and m
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt`, deterministically, with no dependencies, after validating it against the brief (one line, at most 280 characters). `entry.txt` in this repo holds the same line. Running it prints the line plus its character count (230).
+Writes the line to `/output/entry.txt`, deterministically, with no dependencies, after validating it against the brief (one line, at most 280 characters). `entry.txt` in this repo holds the same line. Running it prints the line plus its character count (174).
 
 ---
 
