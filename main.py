@@ -1,15 +1,19 @@
-"""Indonesia in One Line — make.fun entry.
+"""Indonesia in One Line — make.fun entry (v3).
 
 Writes the single promotional line (max 280 characters) to /output/entry.txt,
 deterministically, with no external dependencies.
+
+v3 design (judge brief, criteria in order): one concrete scene, not a stack —
+dawn on Bromo, crater smoke below your boots, the valley turning gold — then
+an explicit booking push ("Book the flight"). 174 characters, 56 shorter
+than v2, so it also wins the byte tie-break on an exact rate tie.
 """
 from pathlib import Path
 
 LINE = (
-    "Seventeen thousand islands, one sunrise over Bromo's smoking crater, "
-    "salt on your skin in Raja Ampat, and a grandmother in Yogyakarta pressing "
-    "warm klepon into your hands \u2014 Indonesia doesn't ask you to visit, "
-    "it dares you to stay."
+    "At dawn on Bromo, the crater smokes below your boots and the whole "
+    "valley turns gold \u2014 Indonesia is the morning you will measure "
+    "every other morning against. Book the flight."
 )
 
 
